@@ -1,0 +1,42 @@
+/* Apperceptive brand tokens: colors and font stacks shared by every Apperceptive site.
+   Every text color pairs with its background at 4.5:1 or better in both modes. */
+:root {
+  --paper: #fbfbfd;
+  --paper-2: #f1f1f7;
+  --ink: #1c1d22;
+  --ink-2: #565963;
+  --rule: #e2e2ea;
+  --accent: #4553b5;
+  --accent-bg: #4553b5;
+  --accent-bg-hover: #38449a;
+  --on-accent: #ffffff;
+  --grad-a: #6b78d6;
+  --grad-b: #2fa99b;
+  --error: #a1261c;
+  --error-bg: #fbeae7;
+  --ok: #1f6b4a;
+  --ok-bg: #e5f3ee;
+  /* Inter first (see fonts.css), then the system fonts while it loads or if it fails. */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  /* For pages that show Japanese: Inter has no kana or kanji. Load Noto Sans JP from Google Fonts (see README). */
+  --font-sans-jp: "Inter", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #121318;
+    --paper-2: #1b1c24;
+    --ink: #e9e9ef;
+    --ink-2: #a3a6b2;
+    --rule: #2a2b33;
+    --accent: #a3adf0;
+    --accent-bg: #5361c8;
+    --accent-bg-hover: #4553b5;
+    --on-accent: #ffffff;
+    --grad-a: #8f9be6;
+    --grad-b: #79c7bd;
+    --error: #ffa79f;
+    --error-bg: #3a1f1c;
+    --ok: #86d6b6;
+    --ok-bg: #1b2d27;
+  }
+}
