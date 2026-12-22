@@ -16,10 +16,10 @@
   --error-bg: #fbeae7;
   --ok: #1f6b4a;
   --ok-bg: #e5f3ee;
-  /* Inter first (see fonts.css), then the system fonts while it loads or if it fails. */
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
-  /* For pages that show Japanese: Inter has no kana or kanji. Load Noto Sans JP from Google Fonts (see README). */
-  --font-sans-jp: "Inter", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+  /* Manrope first (see fonts.css), then the system fonts while it loads or if it fails. */
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  /* For pages that show Japanese: Manrope has no kana or kanji. Load Noto Sans JP from Google Fonts (see README). */
+  --font-sans-jp: "Manrope", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
