@@ -5,8 +5,8 @@ The colors, fonts and monogram shared by every Apperceptive site, written once.
 | File | What |
 |---|---|
 | `tokens.css` | Light and dark colors as CSS variables, and the font stacks `--font-sans` and `--font-sans-jp` |
-| `fonts.css` | The `@font-face` rule for Manrope, one variable font for weights 200 to 800 |
-| `fonts/` | Manrope as WOFF, made from `Manrope-VF.ttf` by `scripts/make-fonts.py` |
+| `fonts.css` | The `@font-face` rules for Figtree, one variable font for weights 300 to 900 |
+| `fonts/` | Figtree as WOFF2, Latin and Latin Extended, from the `@fontsource-variable/figtree` 6.0.0 package |
 | `apperceptive-monogram.svg` | The "ap" monogram, designed in 2020 for the Apperceptive Systems project, recolored in 2026 |
 
 ## Using it in a site
@@ -24,7 +24,7 @@ A site with a Content-Security-Policy needs `font-src 'self'` for the fonts, and
 
 ### Pages that show Japanese
 
-Manrope has no kana or kanji. On those pages use `font-family: var(--font-sans-jp)` and load Noto Sans JP from Google Fonts, which sends only the slices of the font a page uses:
+Figtree has no kana or kanji. On those pages use `font-family: var(--font-sans-jp)` and load Noto Sans JP from Google Fonts, which sends only the slices of the font a page uses:
 
 ```html
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,4 +36,4 @@ A site with a Content-Security-Policy must then allow `style-src https://fonts.g
 
 ## Licenses
 
-Manrope is copyright 2019 The Manrope Project Authors (<https://github.com/googlefonts/manrope>) and is licensed under the SIL Open Font License 1.1 (<https://openfontlicense.org>). Noto Sans JP is loaded from Google Fonts under the same license. The monogram, the names Apperceptive, Appercepticon, Apperceptorium and Apperceptoricon, and the color pairing are Apperceptive's: all rights reserved, and nothing in this repository licenses their use.
+Figtree is copyright 2022 The Figtree Project Authors (<https://github.com/erikdkennedy/figtree>) and is licensed under the SIL Open Font License 1.1 (<https://openfontlicense.org>). Noto Sans JP is loaded from Google Fonts under the same license. The monogram, the names Apperceptive, Appercepticon, Apperceptorium and Apperceptoricon, and the color pairing are Apperceptive's: all rights reserved, and nothing in this repository licenses their use.
